@@ -30,7 +30,7 @@ In Jail:
 
 ### Property Information Matrix - [B]
 
-Real Variables:
+### Real Variables
 * A
 * B
 * C
