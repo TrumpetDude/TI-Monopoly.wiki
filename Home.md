@@ -7,8 +7,10 @@ I started this project a couple of years ago and got about halfway through, but 
 
 ## Technical Documentation
 ### [Programs](https://github.com/TrumpetDude/TI-Monopoly/wiki/Programs)
+Naming Conventions, Programs List, Program Function and Flow
 
-### Variables
+### [Variables](https://github.com/TrumpetDude/TI-Monopoly/wiki/Variables)
+Player Information Matrix, Property Information Matrix, Real Variables
 
 ## Extra Information
 
