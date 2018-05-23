@@ -44,7 +44,7 @@ For railroads<sup>2</sup>: Total # of railroads owned by the player that owns th
 
 For utilities<sup>3</sup>: 1 if other utility is owned by the same player, 0 if otherwise
 
-|  Space # / Row # | Space Type* | Cost<sup>1,2,3</sup> | Rent<sup>1</sup> | With 1 House<sup>1</sup> | 2 Houses<sup>1</sup> | 3 houses<sup>1</sup> | 4 Houses<sup>1</sup> | Hotel (5 houses)<sup>1</sup> | # Houses on property<sup>1</sup> | Owned (0 or player#)<sup>1,2,3</sup> | Mortgaged? | Other in group<sup>1,2,3</sup> | Other in group<sup>1,2</sup> | Other in group<sup>2</sup> | Same player owwning info** |  
+|  Space # / Row # (not in matrix on calc to save memory) | Space Type* | Cost<sup>1,2,3</sup> | Rent<sup>1</sup> | With 1 House<sup>1</sup> | 2 Houses<sup>1</sup> | 3 houses<sup>1</sup> | 4 Houses<sup>1</sup> | Hotel (5 houses)<sup>1</sup> | # Houses on property<sup>1</sup> | Owned (0 or player#)<sup>1,2,3</sup> | Mortgaged? | Other in group<sup>1,2,3</sup> | Other in group<sup>1,2</sup> | Other in group<sup>2</sup> | Same player owwning info** |  
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 |  1 | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  2 | 1 | 60 | 2 | 10 | 30 | 90 | 160 | 250 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
