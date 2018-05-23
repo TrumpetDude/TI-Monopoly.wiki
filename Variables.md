@@ -87,6 +87,8 @@ For utilities<sup>3</sup>: 1 if other utility is owned by the same player, 0 if 
 |  39 | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  40 | 1 | 400 | 50 | 200 | 500 | 1400 | 1700 | 2000 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
 
+Blank Spaces will contain -1 in the matrix on the calculator because it does not allow empty cells.
+
 ### Real Variables
 * A
 * B
