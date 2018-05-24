@@ -29,9 +29,11 @@ In Jail:
 * 3 = Has 3 rolls remaining.
 
 ### Property Information Matrix - [B]
+This stores the permanent (rent, cost, etc.) and temporary (owner, # of houses, etc) for all of the spaces on the board.
 
-
-*1=standard property
+<details> 
+  <summary>Show/Hide </summary>
+    *1=standard property
 2=railroad
 3=utility
 4=chance
@@ -89,6 +91,9 @@ For utilities<sup>3</sup>: 1 if other utility is owned by the same player, 0 if 
 
 Blank Spaces will contain -1 in the matrix on the calculator because it does not allow empty cells.
 
+</details>
+
+
 ### Real Variables
 * A
 * B
@@ -116,3 +121,6 @@ Blank Spaces will contain -1 in the matrix on the calculator because it does not
 * X
 * Y
 * Z
+
+Lists:
+⸤CHANCE and ⸤CHEST will store values (-100, 45, etc) that correspond to money changes from chance cards. Additionally, values such as 1, 2, or 3 will be used to indicate special cards (go to a space, pay per house or to another player, etc.) The lists are cycled through using `augment(deltaList(cumSum(L1)),{⸤LIST(1->⸤LIST`, which deletes the first element of a list, everything up, and puts the first element on the end, just like drawing a card and placing it on the bottom of the deck.
