@@ -1,19 +1,51 @@
 ## Programs
 
+At some point, I would like to bundle all of these programs together into an app. Until the project is finished, they will remain separate programs.
+
 ### Naming Convention
 1. A      - keeps the programs at the top of my list; they are easier to work on this way
 2. MN     - indicates that this is part of the Monopoly group of programs
-3. [NAME] - A short indicator of what the program does
+3. [NAME] - a short indicator of what the program does
 
 ### Programs List
-* AMNMENU - the main menu of the program
-* AMNNEW  - creates a new game
+* AMNMENU  - the main menu of the program
+* AMNNEW   - creates a new game
+* AMNMOVE  - rolls the dice and moves the player
+* AMNTURN  - function varies depending on what space is landed on
+* AMNAUCT  - auctions properties
+* AMNMANAG - where players manage their properties (buy/sell houses, mortgage)
+* AMNTRADE - allows people to trade properties
 
-### Program Function and Flow
+### Program Functions:
+Corresponding code snippets will be added here eventually.
+
 AMNMENU (starting program):
 * label 0: menu
 * label 1: directs to AMNNEW
-* label 2: quits the program
+* label 2: settings (Free Parking house rules)
+* label 3: quits the program
 
-AMNNEW (from AMNMENU): 
+AMNNEW:
+* resets all variables
+* directs to AMNMOVE
 
+AMNMOVE:
+* rolls the dice
+* notes if they rolled doubles (sends to jail if 3 in a row)
+* checks if player is in jail and acts accordingly if they are (more details on this once it is written)
+* otherwise, moves the player. While moving, checks if player passes go
+* otherwise, directs to AMNTURN
+
+AMNTURN:
+* checks what program directed to it, skips the next three steps unless coming from AMNMOVE
+* checks if a special space (not a property) was landed on and acts accordingly (more details later)
+* The player pays rent on the property, buys it, or does nothing, depending on who owns it and what they want to do.
+* If it is unowned and the player passes, directs to AMNAUCT
+* gives the option to end turn, manage their properties (directs to AMNMANAG), or trade properties (directs to AMNTRADE)
+* if doubles were rolled, directs back to AMNMOVE
+
+AMNMANAG:
+* For now, gives a message saying this is not available and directs back to AMNTURN
+
+AMNTRADE:
+* For now, gives a message saying this is not available and directs back to AMNTURN
