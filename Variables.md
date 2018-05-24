@@ -1,7 +1,10 @@
 ## Variables
 
 ### Player Information Matrix - [A]
+Stores information about the players.
 
+<details> 
+  <summary>Show/Hide </summary>
 
 | Player# (Matrix column #)  | 1  | 2  | 3  | 4  |
 |---|---|---|---|---|
@@ -12,11 +15,11 @@
 The number of columns in the matrix denotes how many people are playing.
 
 Current Space:
-* 0 = Go
-* 10 = Jail
-* 20 = Free Parking
-* 30 = Go To Jail (after landing here, space is changed to 10)
-* *5 = Railroad
+* 1 = Go
+* 11 = Jail
+* 21 = Free Parking
+* 31 = Go To Jail (after landing here, space is changed to 10)
+* *6 = Railroad
 
 Current Money:
 * 0 = bankrupt or not playing
@@ -27,72 +30,53 @@ In Jail:
 * 1 = Has 1 roll remaining. Must pay or use GOOJF card if doubles are not rolled.
 * 2 = Has 2 rolls remaining.
 * 3 = Has 3 rolls remaining.
+</details>
 
 ### Property Information Matrix - [B]
-This stores the permanent (rent, cost, etc.) and temporary (owner, # of houses, etc) for all of the spaces on the board.
+This stores the permanent (rent, cost, etc.) and temporary (owner, # of houses, etc) for all of the properties on the board.
 
 <details> 
   <summary>Show/Hide </summary>
-    *1=standard property
-2=railroad
-3=utility
-4=chance
-5=community chest
-6=other (corners, taxes)
+*Set/Improvement information:
 
-**For standard properties<sup>1</sup>: 1 if whole set is owned, 0 otherwise, -1 in second space if only 2 in group
+* For standard properties: houses - 0-5 (5=hotel) (0.5 = full set owned but unmimproved)
 
-For railroads<sup>2</sup>: Total # of railroads owned by the player that owns that RR
+* For railroads: Total # RRs owned by same player (0=unowned)
 
-For utilities<sup>3</sup>: 1 if other utility is owned by the same player, 0 if otherwise
+* For utilities: Total # Utilities owned by same player
 
-|  Space # / Row # (not in matrix on calc to save memory) | Space Type* | Cost<sup>1,2,3</sup> | Rent<sup>1</sup> | With 1 House<sup>1</sup> | 2 Houses<sup>1</sup> | 3 houses<sup>1</sup> | 4 Houses<sup>1</sup> | Hotel (5 houses)<sup>1</sup> | # Houses on property<sup>1</sup> | Owned (0 or player#)<sup>1,2,3</sup> | Mortgaged? | Other in group<sup>1,2,3</sup> | Other in group<sup>1,2</sup> | Other in group<sup>2</sup> | Same player owwning info** |  
-|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|  1 | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  2 | 1 | 60 | 2 | 10 | 30 | 90 | 160 | 250 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  3 | 5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  4 | 1 | 60 | 4 | 20 | 60 | 180 | 320 | 450 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  5 | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  6 | 2 | 200 |  |  |  |  |  |  |  | 0/1 | 0/1 | 16 | 26 | 36 | 0, 1-4 |
-|  7 | 1 | 100 | 6 | 30 | 90 | 270 | 400 | 550 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  8 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  9 | 1 | 100 | 6 | 30 | 90 | 270 | 400 | 550 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  10 | 1 | 120 | 8 | 40 | 100 | 300 | 450 | 600 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  11 | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  12 | 1 | 140 | 10 | 50 | 150 | 450 | 625 | 750 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  13 | 3 |  |  |  |  |  |  |  |  |  | 0/1 | 29 |  |  | 0/1 |
-|  14 | 1 | 140 | 10 | 50 | 150 | 450 | 625 | 750 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  15 | 1 | 160 | 12 | 60 | 180 | 500 | 700 | 900 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  16 | 2 | 200 |  |  |  |  |  |  |  | 0/1 | 0/1 | 6 | 26 | 36 | 0, 1-4 |
-|  17 | 1 | 180 | 14 | 70 | 200 | 550 | 750 | 950 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  18 | 5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  19 | 1 | 180 | 14 | 70 | 200 | 550 | 750 | 950 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  20 | 1 | 200 | 16 | 80 | 220 | 600 | 800 | 1000 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  21 | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  22 | 1 | 220 | 18 | 90 | 250 | 700 | 875 | 1050 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  23 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  24 | 1 | 220 | 20 | 100 | 300 | 750 | 925 | 1100 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  25 | 1 | 240 | 22 | 110 | 330 | 800 | 975 | 1150 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  26 | 2 | 200 |  |  |  |  |  |  |  | 0/1 | 0/1 | 6 | 16 | 36 | 0, 1-4 |
-|  27 | 1 | 260 | 22 | 110 | 330 | 800 | 975 | 1150 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  28 | 1 | 260 | 22 | 110 | 330 | 800 | 975 | 1150 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  29 | 3 | 150 |  |  |  |  |  |  |  | 0/1 | 0/1 | 13 |  |  | 0/1 |
-|  30 | 1 | 280 | 24 | 120 | 360 | 850 | 1025 | 1200 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  31 | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  32 | 1 | 300 | 26 | 130 | 390 | 900 | 1100 | 1275 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  33 | 1 | 300 | 26 | 130 | 390 | 900 | 1100 | 1275 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  34 | 5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  35 | 1 | 320 | 28 | 150 | 450 | 1000 | 1200 | 1400 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  36 | 2 | 200 |  |  |  |  |  |  |  | 0/1 | 0/1 | 6 | 16 | 26 | 0, 1-4 |
-|  37 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  38 | 1 | 350 | 35 | 175 | 500 | 1100 | 1300 | 1500 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-|  39 | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  40 | 1 | 400 | 50 | 200 | 500 | 1400 | 1700 | 2000 | 0-5 | 0/1 | 0/1 |  |  |  | 0/1 |
-
-Blank Spaces will contain -1 in the matrix on the calculator because it does not allow empty cells.
+|  Space # | Space Type 1=standard property, 2=railroad, 3=utiliy | cost | rent | 1 house | 2 houses | 3 houses | 4 houses | hotel | Set/Improvement information* | owned (0 or player #, add .5 if mortgaged) |
+|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+|  2 | 1 | 60 | 2 | 10 | 30 | 90 | 160 | 250 | 0-5 | 0, 1-4.5 |
+|  4 | 1 | 60 | 4 | 20 | 60 | 180 | 320 | 450 | 0-5 | 0, 1-4.5 |
+|  6 | 2 | 200 | 0 | 0 | 0 | 0 | 0 | 0 | 0, 1-4 | 0, 1-4.5 |
+|  7 | 1 | 100 | 6 | 30 | 90 | 270 | 400 | 550 | 0-5 | 0, 1-4.5 |
+|  9 | 1 | 100 | 6 | 30 | 90 | 270 | 400 | 550 | 0-5 | 0, 1-4.5 |
+|  10 | 1 | 120 | 8 | 40 | 100 | 300 | 450 | 600 | 0-5 | 0, 1-4.5 |
+|  12 | 1 | 140 | 10 | 50 | 150 | 450 | 625 | 750 | 0-5 | 0, 1-4.5 |
+|  13 | 3 | 150 | 0 | 0 | 0 | 0 | 0 | 0 | 0, 1-2 | 0, 1-4.5 |
+|  14 | 1 | 140 | 10 | 50 | 150 | 450 | 625 | 750 | 0-5 | 0, 1-4.5 |
+|  15 | 1 | 160 | 12 | 60 | 180 | 500 | 700 | 900 | 0-5 | 0, 1-4.5 |
+|  16 | 2 | 200 | 0 | 0 | 0 | 0 | 0 | 0 | 0, 1-4 | 0, 1-4.5 |
+|  17 | 1 | 180 | 14 | 70 | 200 | 550 | 750 | 950 | 0-5 | 0, 1-4.5 |
+|  19 | 1 | 180 | 14 | 70 | 200 | 550 | 750 | 950 | 0-5 | 0, 1-4.5 |
+|  20 | 1 | 200 | 16 | 80 | 220 | 600 | 800 | 1000 | 0-5 | 0, 1-4.5 |
+|  22 | 1 | 220 | 18 | 90 | 250 | 700 | 875 | 1050 | 0-5 | 0, 1-4.5 |
+|  24 | 1 | 220 | 20 | 100 | 300 | 750 | 925 | 1100 | 0-5 | 0, 1-4.5 |
+|  25 | 1 | 240 | 22 | 110 | 330 | 800 | 975 | 1150 | 0-5 | 0, 1-4.5 |
+|  26 | 2 | 200 | 0 | 0 | 0 | 0 | 0 | 0 | 0, 1-4 | 0, 1-4.5 |
+|  27 | 1 | 260 | 22 | 110 | 330 | 800 | 975 | 1150 | 0-5 | 0, 1-4.5 |
+|  28 | 1 | 260 | 22 | 110 | 330 | 800 | 975 | 1150 | 0-5 | 0, 1-4.5 |
+|  29 | 3 | 150 | 0 | 0 | 0 | 0 | 0 | 0 | 0, 1-2 | 0, 1-4.5 |
+|  30 | 1 | 280 | 24 | 120 | 360 | 850 | 1025 | 1200 | 0-5 | 0, 1-4.5 |
+|  32 | 1 | 300 | 26 | 130 | 390 | 900 | 1100 | 1275 | 0-5 | 0, 1-4.5 |
+|  33 | 1 | 300 | 26 | 130 | 390 | 900 | 1100 | 1275 | 0-5 | 0, 1-4.5 |
+|  35 | 1 | 320 | 28 | 150 | 450 | 1000 | 1200 | 1400 | 0-5 | 0, 1-4.5 |
+|  36 | 2 | 200 | 0 | 0 | 0 | 0 | 0 | 0 | 0, 1-4 | 0, 1-4.5 |
+|  38 | 1 | 350 | 35 | 175 | 500 | 1100 | 1300 | 1500 | 0-5 | 0, 1-4.5 |
+|  40 | 1 | 400 | 50 | 200 | 500 | 1400 | 1700 | 2000 | 0-5 | 0, 1-4.5 |
 
 </details>
-
 
 ### Real Variables
 * A
