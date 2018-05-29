@@ -1,5 +1,5 @@
 ### In the Works:
-* New Game program (resets the matrices, etc.)
+* AMNNEW - New Game program (resets the matrices, etc.)
 
 ### Completed:
 * 29 May 2018 - Property Information Matrix
