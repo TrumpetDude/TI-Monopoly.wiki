@@ -22,11 +22,13 @@ Corresponding code snippets will be added here eventually.
 AMNMENU (starting program):
 * label 0: menu
 * label 1: directs to AMNNEW
-* label 2: settings (Free Parking house rules)
-* label 3: quits the program
+* label 2: quits the program
+* more menu options will be added later
 
 AMNNEW:
-* resets all variables
+* resets Property Info Matrix
+* resets Player Info Matrix
+* resets all other Variables
 * directs to AMNMOVE
 
 AMNMOVE:
