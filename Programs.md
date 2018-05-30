@@ -26,7 +26,9 @@ AMNMENU (starting program):
 * more menu options will be added later
 
 AMNNEW:
-* resets Property Info Matrix
+* Set/Improvement and Ownership information (last 2 columns) of Property Info Matrix
+
+`Sets dimensions to {28,9} (cutting off the last two rows), then sets them back to {28,11} (the columns are now filled with zeroes)`
 * resets Player Info Matrix
 * resets all other Variables
 * directs to AMNMOVE
