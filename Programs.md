@@ -27,10 +27,10 @@ AMNMENU (starting program):
 
 AMNNEW:
 * Set/Improvement and Ownership information (last 2 columns) of Property Info Matrix
-
-`Sets dimensions to {28,9} (cutting off the last two rows), then sets them back to {28,11} (the columns are now filled with zeroes)`
-* resets Player Info Matrix
-* resets all other Variables
+Cuts off the last two columns, then puts them back (now filled with 0s)
+* asks how many players and makes sure it is an integer greater than 1
+* resets Player Info Matrix (deletes, sets according to size, gives each player $1500
+* resets all other variables
 * directs to AMNMOVE
 
 AMNMOVE:
