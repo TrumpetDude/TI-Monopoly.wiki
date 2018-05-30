@@ -84,8 +84,10 @@ For holding values that stand alone and do not make sense to be grouped together
 <details> 
   <summary>Show/Hide </summary>
 
-| Variable  | Type  | Set  | Changed  | Used  |
+| Variable  | Type  | Set  | Changed  | Function|
 |---|---|---|---|---|
+|  I| Real  |  During For() loops |  During For() Loops| Iterating  |
+|  K| Real  |  |  | Storing getKey  |
 |  N| Real  |  During AMNNEW |  Never | Setting dimensions of [A]  |
 </details>
 
