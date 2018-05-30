@@ -79,7 +79,7 @@ This stores the permanent (rent, cost, etc.) and temporary (owner, # of houses, 
 </details>
 
 ### Real Variables
-For holding values that stand alone and do not make sense to be grouped together. These may end up using multiple parts (through decomals or complex numbers) to store more data if needed.
+For holding values that stand alone and do not make sense to be grouped together. These may end up having multiple parts (through decimals or complex numbers) to store more data if needed.
 
 <details> 
   <summary>Show/Hide </summary>
@@ -113,12 +113,10 @@ For holding values that stand alone and do not make sense to be grouped together
 
 ### Lists:
 
-For simple, one-time/temporary tasks such as filling rows with 0s, I will use lists like L1 to save memory. For more complex things that have to be referenced multiple times, I will use named lists.
+Used for small groups of related values or for iterating through things.
 
 <details> 
   <summary>Show/Hide </summary>
 
 * ⸤CHANCE and ⸤CHEST will store values (-100, 45, etc) that correspond to money changes from chance cards. Additionally, values such as 1, 2, or 3 will be used to indicate special cards (go to a space, pay per house or to another player, etc.) The lists are cycled through using `augment(deltaList(cumSum(L1)),{⸤LIST(1->⸤LIST`, which deletes the first element of a list, everything up, and puts the first element on the end, just like drawing a card and placing it on the bottom of the deck.
-
-* L1 holds the rows of matrix [B] that are to be set to 0s at the start of the game. 
 </details>
