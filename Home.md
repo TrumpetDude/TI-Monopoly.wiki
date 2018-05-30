@@ -13,7 +13,7 @@ Completed parts of the project and what is currently being worked on.
 Naming Conventions, Programs List, Program Function and Flow
 
 ### [Variables](https://github.com/TrumpetDude/TI-Monopoly/wiki/Variables)
-Player Information Matrix, Property Information Matrix, Real Variables
+Everything about how program data is stored and modified.
 
 ## Extra Information
 
