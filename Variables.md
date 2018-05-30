@@ -83,32 +83,10 @@ For holding values that stand alone and do not make sense to be grouped together
 
 <details> 
   <summary>Show/Hide </summary>
-* A
-* B
-* C
-* D
-* E
-* F
-* G
-* H
-* I
-* J
-* K
-* L
-* M
-* N
-* O
-* P
-* Q
-* R
-* S
-* T
-* U
-* V
-* W
-* X
-* Y
-* Z
+
+| Variable  | Type  | Set  | Changed  | Used  |
+|---|---|---|---|---|
+|  N| Real  |  During AMNNEW |  Never | Setting dimensions of [A]  |
 </details>
 
 ### Lists:
