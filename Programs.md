@@ -31,6 +31,7 @@ Cuts off the last two columns, then puts them back (now filled with 0s)
 * asks how many players and makes sure it is an integer greater than 1
 * resets Player Info Matrix (deletes, sets according to size, gives each player $1500
 * resets all other variables
+* clears the home and graph screen
 * directs to AMNMOVE
 
 AMNMOVE:
