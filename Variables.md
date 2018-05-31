@@ -84,14 +84,14 @@ For holding values that stand alone and do not make sense to be grouped together
 <details> 
   <summary>Show/Hide </summary>
 
-|Variable|Type|Set|Changed|Function|
-|---|---|---|---|---|
-|C|Real|AMNMOVE|Every Roll|Store Die Value|
-|D|Real|AMNMOVE|Every Roll|Store Dice Values|
-|I|Real|During For() loops|During For() Loops|Iterating |
-|K|Real|||Storing getKey||
-|N|Real|AMNNEW|Never|Setting dimensions of [A]|
-|P|Real|AMNNEW|Every Turn at end of AMNTURN|Track current player|
+|Variable|Meaning|Type|Set|Changed|Function|
+|---|---|---|---|---|---|
+|C|Die #|Real|AMNMOVE|Every Roll|Store Die Value|
+|D|Die #|Real|AMNMOVE|Every Roll|Store Die Value|
+|I|Iterator|Real|For() loops|During For() Loops|Iterating |
+|K|Last pressed key|Real|||Storing getKey|
+|N|Number of players|Real|AMNNEW|Never|Setting dimensions of [A]|
+|P|Current player|Real|AMNNEW|Every Turn at end of AMNTURN|Track current player|
 </details>
 
 ### Lists:
