@@ -5,7 +5,7 @@ This is a Monopoly game that can be played on the TI-83+ series of calculators.
 
 I started this project a couple of years ago and got about halfway through, but I didn't work on it for a couple of months. When I got back, I found that my documentation was insufficient and I could not read my spaghetti-code. Now, with a couple more years of programming under my belt, I am giving it another shot.
 
-My goal is not just to create a functioning monopoly program, but to create a really good one. I would like to push the limits of TI-Basic and my own programming abilities and make something really worth playing.
+My goal is not just to create a functioning monopoly program, but to create a really good one. I would like to push the limits of TI-Basic and my own programming abilities and make something really worth playing. However, I don't want users to have to install a bunch of libraries or use a shell.
 
 ### [Progress](https://github.com/TrumpetDude/TI-Monopoly/wiki/Progress)
 Completed parts of the project and what is currently being worked on.
