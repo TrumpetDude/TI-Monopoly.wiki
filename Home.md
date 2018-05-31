@@ -1,9 +1,11 @@
 # TI-Monopoly
 
 ## About the Project
-This is a Monopoly game that can be played on the TI-83+ series of calculators. I am writing it in pure TI-Basic.
+This is a Monopoly game that can be played on the TI-83+ series of calculators.
 
 I started this project a couple of years ago and got about halfway through, but I didn't work on it for a couple of months. When I got back, I found that my documentation was insufficient and I could not read my spaghetti-code. Now, with a couple more years of programming under my belt, I am giving it another shot.
+
+My goal is not just to create a functioning monopoly program, but to create a really good one. I would like to push the limits of TI-Basic and my own programming abilities and make something really worth playing.
 
 ### [Progress](https://github.com/TrumpetDude/TI-Monopoly/wiki/Progress)
 Completed parts of the project and what is currently being worked on.
@@ -17,7 +19,11 @@ Everything about how program data is stored and modified.
 
 ## Extra Information
 
+### What language is it written in?
+Primarily, TI-Basic. I intend to use a few assembly hexcodes here and there for the graphics.
+### How much memory will the program take up?
+Currently, it's hard to tell, but my goal is under 15000 bytes. Once it is complete, I plan to package it in an app so that it doesn't fill up the RAM and the many programs won't crowd the programs list.
 ### Can I try out the program?
-Not yet.
+Not yet. It'll be a while.
 ### When will the program be ready?
 It's too early to tell.
