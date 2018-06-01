@@ -8,9 +8,9 @@ Stores information about the players.
 
 | Player# (Matrix column #)  | 1  | 2  | 3  | 4  |
 |---|---|---|---|---|
-|  Current Space (2)| 0-39  |  0-39 |  0-39 | 0-39  |
-|  Current Money (3)| 0, 1+  |  0, 1+ | 0, 1+  | 0, 1+  |
-|  In Jail? (4)| 0, 1-3  |  0, 1-3 | 0, 1-3  | 0, 1-3  |
+|  Current Space (1)| 0-39  |  0-39 |  0-39 | 0-39  |
+|  Current Money (2)| 0, 1+  |  0, 1+ | 0, 1+  | 0, 1+  |
+|  In Jail? (3)| 0, 1-3  |  0, 1-3 | 0, 1-3  | 0, 1-3  |
 
 The number of columns in the matrix denotes how many people are playing.
 
@@ -92,6 +92,7 @@ For holding values that stand alone and do not make sense to be grouped together
 |K|Last pressed key|Real|||Storing getKey|
 |N|Number of players|Real|AMNNEW|Never|Setting dimensions of [A]|
 |P|Current player|Real|AMNNEW|Every Turn at end of AMNTURN|Track current player|
+|R|Rolls|Real|AMNNEW|+1 every doubles roll, reset at begining of AMNTURN|Track how many doubles are rolled|
 </details>
 
 ### Lists:
