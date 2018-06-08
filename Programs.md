@@ -35,12 +35,13 @@ Cuts off the last two columns, then puts them back (now filled with 0s)
 
 AMNMOVE:
 This is the engine for the game.
-![AMNMOVE Program Flow.jpeg](https://imgur.com/a/NaGEOaZ)
+See AMNMOVE Program Flow.jpeg for a flowchart and sequence of the code.
 * rolls the dice
 * notes if they rolled doubles (sends to jail if 3 in a row, rolls again otherwise)
 * checks if the player is in jail and acts accordingly if they are
 * Moves the player, checks if player passes go
 * Directs to AMNTURN
+* Once the turn is finished, changes turn (or there were no doubles) and restarts
 
 AMNTURN:
 * checks what program directed to it, skips the next three steps unless coming from AMNMOVE
@@ -51,7 +52,7 @@ AMNTURN:
 * if doubles were rolled, directs back to AMNMOVE
 
 AMNMANAG:
-* For now, gives a message saying this is not available and directs back to AMNTURN
+* For now, simply displays the program name and directs back to AMNTURN
 
 AMNTRADE:
-* For now, gives a message saying this is not available and directs back to AMNTURN
+* For now, simply displays the program name and directs back to AMNTURN
