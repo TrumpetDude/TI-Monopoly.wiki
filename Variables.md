@@ -90,7 +90,7 @@ For holding values that stand alone and do not make sense to be grouped together
 |D|Die #|Real|AMNMOVE|Every Roll|Store Die Value|
 |I|Iterator|Real|For() loops|During For() Loops|Iterating |
 |K|Last pressed key|Real|||Storing getKey|
-|N|Number of players|Real|AMNNEW|Never|Setting dimensions of [A]|
+|N|Number of players|Real|AMNNEW|Never|Set dimensions of [A], know when to loop back to first player|
 |P|Current player|Real|AMNNEW|Every Turn at end of AMNTURN|Track current player|
 |R|Rolls|Real|AMNNEW|+1 every doubles roll, reset at begining of AMNTURN|Track how many doubles are rolled|
 </details>
