@@ -1,5 +1,4 @@
 ## Programs
-
 At some point, I would like to bundle all of these programs together into an app. Until the project is finished, they will remain separate programs.
 
 ### Naming Convention
@@ -35,11 +34,13 @@ Cuts off the last two columns, then puts them back (now filled with 0s)
 * directs to AMNMOVE
 
 AMNMOVE:
+This is the engine for the game.
+![AMNMOVE Program Flow.jpeg](https://imgur.com/a/NaGEOaZ)
 * rolls the dice
-* notes if they rolled doubles (sends to jail if 3 in a row)
-* checks if player is in jail and acts accordingly if they are (more details on this once it is written)
-* otherwise, moves the player. While moving, checks if player passes go
-* otherwise, directs to AMNTURN
+* notes if they rolled doubles (sends to jail if 3 in a row, rolls again otherwise)
+* checks if the player is in jail and acts accordingly if they are
+* Moves the player, checks if player passes go
+* Directs to AMNTURN
 
 AMNTURN:
 * checks what program directed to it, skips the next three steps unless coming from AMNMOVE
