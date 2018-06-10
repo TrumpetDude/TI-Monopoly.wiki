@@ -8,7 +8,7 @@ Stores information about the players.
 
 | Player# (Matrix column #)  | 1  | 2  | 3  | 4  |
 |---|---|---|---|---|
-|  Current Space (1)| 0-39  |  0-39 |  0-39 | 0-39  |
+|  Current Space (1)| 1-39  |  1-39 |  1-39 | 1-39  |
 |  Current Money (2)| 0, 1+  |  0, 1+ | 0, 1+  | 0, 1+  |
 |  In Jail? (3)| 0, 1-3  |  0, 1-3 | 0, 1-3  | 0, 1-3  |
 
