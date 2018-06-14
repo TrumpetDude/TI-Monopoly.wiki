@@ -8,11 +8,11 @@ Stores information about the players.
 
 | Player# (Matrix column #)  | 1  | 2  | 3  | 4  |
 |---|---|---|---|---|
-|  Current Space (1)| 1-39  |  1-39 |  1-39 | 1-39  |
+|  Current Space (1)| 1-40  |  1-40 |  1-40 | 1-40  |
 |  Current Money (2)| 0, 1+  |  0, 1+ | 0, 1+  | 0, 1+  |
 |  In Jail? (3)| 0, 1-3  |  0, 1-3 | 0, 1-3  | 0, 1-3  |
 
-The number of columns in the matrix denotes how many people are playing.
+Number of columns in the matrix = How many people are playing
 
 Current Space:
 * 1 = Go
@@ -22,8 +22,8 @@ Current Space:
 * *6 = Railroad
 
 Current Money:
-* 0 = bankrupt or not playing
-* 1+ = amount of money
+* -.5 = bankrupt
+* 0+ = amount of money
 
 In Jail:
 * 0 = Not in jail (including Just Visiting)
@@ -88,11 +88,14 @@ For holding values that stand alone and do not make sense to be grouped together
 |---|---|---|---|---|---|
 |C|Die #|Real|AMNMOVE|Every Roll|Store Die Value|
 |D|Die #|Real|AMNMOVE|Every Roll|Store Die Value|
-|I|Iterator|Real|For() loops|During For() Loops|Iterating |
+|I|Iterator|Real|Loops|Loops|Iterating |
 |K|Last pressed key|Real|||Storing getKey|
+|L|Line|Real|AMNINFO|AMNINFO|Ensure not more than 7 lines displayed at once|
 |N|Number of players|Real|AMNNEW|Never|Set dimensions of [A], know when to loop back to first player|
 |P|Current player|Real|AMNNEW|Every Turn at end of AMNTURN|Track current player|
-|R|Rolls|Real|AMNNEW|+1 every doubles roll, reset at begining of AMNTURN|Track how many doubles are rolled|
+|R|Rolls|Real|AMNNEW|+1 every doubles roll, reset at beginning of AMNTURN|Track how many doubles are rolled|
+|V|Player info to View|Real|Input in AMNVIEW|Input in AMNVIEW|Track how many doubles are rolled|
+|Ans|Last evaluated expression|Varies|All the time|All the time|Indicator for Gotos under Ifs (not If:Thens) to avoid memory leaks|
 </details>
 
 ### Lists:
