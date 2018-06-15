@@ -94,6 +94,7 @@ For holding values that stand alone and do not make sense to be grouped together
 |N|Number of players|Real|AMNNEW|Never|Set dimensions of [A], know when to loop back to first player|
 |P|Current player|Real|AMNNEW|Every Turn at end of AMNTURN|Track current player|
 |R|Rolls|Real|AMNNEW|+1 every doubles roll, reset at beginning of AMNTURN|Track how many doubles are rolled|
+|S|Space|Real|Beginning of AMNTURN|Each Roll|Shorten notation for current space|
 |V|Player info to View|Real|Input in AMNVIEW|Input in AMNVIEW|Track how many doubles are rolled|
 |Ans|Last evaluated expression|Varies|All the time|All the time|Indicator for Gotos under Ifs (not If:Thens) to avoid memory leaks|
 </details>
