@@ -92,6 +92,7 @@ For holding values that stand alone and do not make sense to be grouped together
 |K|Last pressed key|Real|||Storing getKey|
 |L|Line|Real|AMNINFO|AMNINFO|Ensure not more than 7 lines displayed at once|
 |N|Number of players|Real|AMNNEW|Never|Set dimensions of [A], know when to loop back to first player|
+|O|Owner of Property Landed On|Real|AMNTURN|AMNTURN if a property is landed on|Store owner or property|
 |P|Current player|Real|AMNNEW|Every Turn at end of AMNTURN|Track current player|
 |R|Rolls|Real|AMNNEW|+1 every doubles roll, reset at beginning of AMNTURN|Track how many doubles are rolled|
 |S|Space|Real|Beginning of AMNTURN|Each Roll|Shorten notation for current space|
