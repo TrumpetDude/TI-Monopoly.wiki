@@ -91,6 +91,7 @@ For holding values that stand alone and do not make sense to be grouped together
 |I|Iterator|Real|Loops|Loops|Iterating |
 |K|Last pressed key|Real|||Storing getKey|
 |L|Line|Real|AMNINFO|AMNINFO|Ensure not more than 7 lines displayed at once|
+|M|Row of [B] corresponding to player space S|Real|Beginning of AMNTURN|Each time AMNTURN Runs|Convert the space the player is on (1-40) to it's corresponding row in Matrix [B] (1-28). 0 if there is no corresponding row (they did not land on a property|
 |N|Number of players|Real|AMNNEW|Never|Set dimensions of [A], know when to loop back to first player|
 |O|Owner of Property Landed On|Real|AMNTURN|AMNTURN if a property is landed on|Store owner or property|
 |P|Current player|Real|AMNNEW|Every Turn at end of AMNTURN|Track current player|
@@ -108,4 +109,6 @@ Used for small groups of related values or for iterating through things.
   <summary>Show/Hide </summary>
 
 * ⸤CHANCE and ⸤CHEST will store values (-100, 45, etc) that correspond to money changes from chance cards. Additionally, values such as 1, 2, or 3 will be used to indicate special cards (go to a space, pay per house or to another player, etc.) The lists are cycled through using `augment(deltaList(cumSum(L1)),{⸤LIST(1->⸤LIST`, which deletes the first element of a list, everything up, and puts the first element on the end, just like drawing a card and placing it on the bottom of the deck.
+
+* ⸤Board contains the rows of Matrix [B] that correspond to each space on the board if there is one
 </details>
