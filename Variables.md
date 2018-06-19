@@ -112,3 +112,15 @@ Used for small groups of related values or for iterating through things.
 
 * ⸤Board contains the rows of Matrix [B] that correspond to each space on the board if there is one
 </details>
+
+### Strings
+
+Used for Word-Related Information
+
+<details> 
+  <summary>Show/Hide </summary>
+* Str1 stores the names of the properties on the board. These will eventually be changed to avoid any copyright infringement. Each space has 16 characters (the width of a monochrome home screen). The string is sliced using the sub() command.
+
+    GO              MEDITERRANEAN AVCOMMUNITY CHEST BALTIC AV       INCOME TAX      READING RR      ORIENTAL AV     CHANCE          VERMONT AV      CONNECTICUT AV  JAIL            ST CHARLES PLACEELECTRIC COMPANYSTATES AV       VIRGINIA AV     PENNSYLVANIA RR ST JAMES PLACE  COMMUNITY CHEST TENNESSEE AV    NEW YORK AV     FREE PARKING    KENTUCKY AV     CHANCE          INDIANA AV      ILLINOIS AV     B AND O RR      ATLANTIC AV     VENTNOR AV      WATER WORKS     MARVIN GARDENS  GO TO JAIL      PACIFIC AV      N. CAROLINA AV  COMMUNITY CHEST PENNSYLVANIA AV SHORT LINE RR   CHANCE          PARK PLACE      LUXURY TAX      BOARDWALK     
+
+</details>
