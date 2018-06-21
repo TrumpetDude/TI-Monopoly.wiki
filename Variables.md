@@ -86,6 +86,7 @@ For holding values that stand alone and do not make sense to be grouped together
 
 |Variable|Meaning|Type|Set|Changed|Function|
 |---|---|---|---|---|---|
+|A|Amount gained or lost from a card|Real|AMNTURN if a card is drawn |When a card is drawn|Store value of chance/community chest draw (temporarily, until actual cards are coded)|
 |C|Die #|Real|AMNMOVE|Every Roll|Store Die Value|
 |D|Die #|Real|AMNMOVE|Every Roll|Store Die Value|
 |I|Iterator|Real|Loops|Loops|Iterating |
