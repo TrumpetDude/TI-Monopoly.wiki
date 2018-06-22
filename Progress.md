@@ -1,11 +1,11 @@
 ### In the Works:
-* Rent for Utilities
-* Rent for Railroads
+* Property Information
 
 ### Completed:
-* 18 June 2018 - Purchasing Properties (AMNBUY)
-* 14 June 2018 - Taxes (AMNTURN), overspending/bankruptcy program (AMNPAY)
-* 6 June 2018 - Rolling, Moving, Go, Jail (AMNMOVE)
-* 30 May 2018 - New Game Creation (AMNNEW)
+* 21 June 2018 - Rent for Utilities and Railroads, basic chance and community chest actions (TURN)
+* 18 June 2018 - Purchasing Properties (BUY)
+* 14 June 2018 - Taxes (TURN), overspending/bankruptcy program (PAY)
+* 6 June 2018 - Rolling, Moving, Go, Jail (MOVE)
+* 30 May 2018 - New Game Creation (NEW)
 * 29 May 2018 - Property Information Matrix ([B])
-* 15 May 2018 - Draft of Main Menu (AMNMENU)
+* 15 May 2018 - Draft of Main Menu (MENU)
