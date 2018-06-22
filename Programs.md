@@ -1,5 +1,5 @@
 ## Programs
-At some point, I would like to bundle all of these programs together into an app. Until the project is finished, they will remain separate programs.
+At some point, I would like to bundle all of these programs together into an app (memory permitting). Until the project is finished, they will remain separate programs. If memory becomes too big of an issue, I will use an assembly hexcode to archive some programs when they are not being used.
 
 ### Naming Convention
 1. A      - keeps the programs at the top of my list; they are easier to work on this way
@@ -19,7 +19,7 @@ At some point, I would like to bundle all of these programs together into an app
 * AMNTRADE - allows people to trade properties
 
 ### Program Functions:
-Corresponding code snippets will be added here eventually.
+This is missing a couple of programs. I'll catch up with it at some point soon.
 
 AMNMENU (starting program):
 * label 0: menu
