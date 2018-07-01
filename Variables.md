@@ -37,7 +37,9 @@ This stores the permanent (rent, cost, etc.) and temporary (owner, # of houses, 
 
 <details> 
   <summary>Show/Hide </summary>
-*Set/Improvement information: Standard prperties only. -1=unimproved, 0=part of full set, 1-4=# of houses, 5=hotel) | owned (0 or player #, add .5 if mortgaged
+*Set/Improvement information: 
+Standard prperties only. 
+-1=unimproved, 0=part of full set, 1-4=# of houses, 5=hotel
 
 | cost | rent | 1 house | 2 houses | 3 houses | 4 houses | hotel | Set/Improvement information*| owned (0 or player #, add .5 if mortgaged |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
@@ -56,8 +58,8 @@ This stores the permanent (rent, cost, etc.) and temporary (owner, # of houses, 
 | 180 | 14 | 70 | 200 | 550 | 750 | 950 | -1 to 5 | 0, 1-4.5 |
 | 200 | 16 | 80 | 220 | 600 | 800 | 1000 | -1 to 5 | 0, 1-4.5 |
 | 220 | 18 | 90 | 250 | 700 | 875 | 1050 | -1 to 5 | 0, 1-4.5 |
-| 220 | 20 | 100 | 300 | 750 | 925 | 1100 | -1 to 5 | 0, 1-4.5 |
-| 240 | 22 | 110 | 330 | 800 | 975 | 1150 | -1 to 5 | 0, 1-4.5 |
+| 220 | 18 | 90 | 250 | 700 | 875 | 1050 | -1 to 5 | 0, 1-4.5 |
+| 240 | 20 | 100 | 300 | 750 | 925 | 1100 | -1 to 5 | 0, 1-4.5 |
 | 200 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0, 1-4.5 |
 | 260 | 22 | 110 | 330 | 800 | 975 | 1150 | -1 to 5 | 0, 1-4.5 |
 | 260 | 22 | 110 | 330 | 800 | 975 | 1150 | -1 to 5 | 0, 1-4.5 |
