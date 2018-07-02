@@ -1,7 +1,10 @@
 ### In the Works:
-* Property Information
+* Rent for Standard Properties
+* Mortgaging
+* Buying/Selling Houses
 
 ### Completed:
+* 2 July 2018 - Information about Properties (INFO)
 * 21 June 2018 - Rent for Utilities and Railroads, basic chance and community chest actions (TURN)
 * 18 June 2018 - Purchasing Properties (BUY)
 * 14 June 2018 - Taxes (TURN), overspending/bankruptcy program (PAY)
