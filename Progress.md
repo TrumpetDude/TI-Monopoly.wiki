@@ -4,7 +4,7 @@
 * Buying/Selling Houses
 
 ### Completed:
-* 2 July 2018 - Information about Properties (INFO)
+* 2 July 2018 - Information about Properties (INFO), Player Names instead of numbers, better property searching algorithm
 * 21 June 2018 - Rent for Utilities and Railroads, basic chance and community chest actions (TURN)
 * 18 June 2018 - Purchasing Properties (BUY)
 * 14 June 2018 - Taxes (TURN), overspending/bankruptcy program (PAY)
