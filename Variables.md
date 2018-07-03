@@ -126,8 +126,7 @@ Used for Word-Related Information
 
 * Str2 is what players input when searching for a property in AMNINFO
 
-* Str3 contains the names of the players. Each name is limited to 9 characters, and the characters not occupied by the name are spaces. For example, in a game with three players, Str3 might look like this:
+* Str3 contains the names of the players. Each name is limited to 9 characters, and the characters not occupied by the name are spaces.
 
-    "BOB      STEPHANIEHERBERT  "
 * Str4 is a temporary string used when players input their names and when a players name is searched for in AMNINFO
 </details>
