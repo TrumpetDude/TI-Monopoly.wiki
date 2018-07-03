@@ -110,6 +110,8 @@ Used for small groups of related values or for iterating through things.
 * ⸤CHANCE and ⸤CHEST will store values (-100, 45, etc) that correspond to money changes from chance cards. Additionally, values such as 1, 2, or 3 will be used to indicate special cards (go to a space, pay per house or to another player, etc.) The lists are cycled through using `augment(deltaList(cumSum(L1)),{⸤LIST(1->⸤LIST`, which deletes the first element of a list, everything up, and puts the first element on the end, just like drawing a card and placing it on the bottom of the deck.
 
 * ⸤Board contains the rows of Matrix [B] that correspond to each space on the board if there is one
+
+* L1 is a temporary list used to check if all members of a set are owned by the same person. It stores 2-3 values that correspond to rows in matrix [B].
 </details>
 
 ### Strings
@@ -122,4 +124,10 @@ Used for Word-Related Information
 
     GO              MEDITERRANEAN AVCOMMUNITY CHEST BALTIC AV       INCOME TAX      READING RR      ORIENTAL AV     CHANCE          VERMONT AV      CONNECTICUT AV  JAIL            ST CHARLES PLACEELECTRIC COMPANYSTATES AV       VIRGINIA AV     PENNSYLVANIA RR ST JAMES PLACE  COMMUNITY CHEST TENNESSEE AV    NEW YORK AV     FREE PARKING    KENTUCKY AV     CHANCE          INDIANA AV      ILLINOIS AV     B AND O RR      ATLANTIC AV     VENTNOR AV      WATER WORKS     MARVIN GARDENS  GO TO JAIL      PACIFIC AV      N. CAROLINA AV  COMMUNITY CHEST PENNSYLVANIA AV SHORT LINE RR   CHANCE          PARK PLACE      LUXURY TAX      BOARDWALK     
 
+* Str2 is what players input when searching for a property in AMNINFO
+
+* Str3 contains the names of the players. Each name is limited to 9 characters, and the characters not occupied by the name are spaces. For example, in a game with three players, Str3 might look like this:
+
+    "BOB      STEPHANIEHERBERT  "
+* Str4 is a temporary string used when players input their names and when a players name is searched for in AMNINFO
 </details>
