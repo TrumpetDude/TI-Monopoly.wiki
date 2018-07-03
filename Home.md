@@ -20,10 +20,10 @@ Everything about how program data is stored and modified.
 ## Extra Information
 
 ### What language is it written in?
-Primarily, TI-Basic. I intend to use a few assembly hexcodes here and there for the graphics.
+Primarily, TI-Basic. I am using a few assembly hexcodes here and there to make it more polished and to save memory by archiving some programs.
 ### How much memory will the program take up?
-Currently, it's ~10000 bytes, and my goal for the final program is <15kb. Once it is complete, I plan to package it in an app so that it doesn't fill up the RAM and the many programs won't crowd the programs list. Unfortunately, it looks like a realistic estimate for the program is 20000 bytes. There is a possibility that the program will be larger than the RAM of a calculator can hold, but I can work around that by using an Assembly Hexcode to archive programs when they are not being used.
+Currently, it's ~1500 bytes. The completed program will be larger than the RAM of a calculator can hold, but I will work around that by using Assembly Hexcodes to archive programs when they are not being used.
 ### Can I try out the program?
-Not yet. It'll be a little while.
+Not yet, but I'll start beta testing soon-ish. The text-based version is ~60% complete and progressing quickly. The graphical version will come out later. Check [here](https://www.cemetech.net/forum/viewtopic.php?p=271454#271454) for the latest updates.
 ### When will the program be ready?
-My goal is to release a Text-Based Version of the program in the next 2 weeks or so and then work on graphics after that.
+My goal is to release a Text-Based Version of the program in the next week or so and then work on graphics after that.
