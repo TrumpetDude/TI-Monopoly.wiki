@@ -82,21 +82,22 @@ For holding values that stand alone and do not make sense to be grouped together
 
 |Variable|Meaning|Type|Set|Changed|Function|
 |---|---|---|---|---|---|
-|A|Amount gained or lost from a card|Real|AMNTURN if a card is drawn |When a card is drawn|Store value of chance/community chest draw (temporarily, until actual cards are coded)|
-|C|Die #|Real|AMNMOVE|Every Roll|Store Die Value|
-|D|Die #|Real|AMNMOVE|Every Roll|Store Die Value|
+|A|Amount gained or lost from a card|Real|MNTURN if a card is drawn |When a card is drawn|Store value of chance/community chest draw (temporarily, until actual cards are coded)|
+|C|Die #|Real|MNMOVE|Every Roll|Store Die Value|
+|D|Die #|Real|MNMOVE|Every Roll|Store Die Value|
 |I|Iterator|Real|Loops|Loops|Iterating |
 |J|Iterator|Real|Loops|Loops|Iterating, iterating another value while I is being used|
-|L|Line|Real|AMNINFO|AMNINFO|Ensure not more than 7 lines displayed at once|
-|M|Row of [B] corresponding to player space S|Real|Beginning of AMNTURN|Each time AMNTURN Runs|Convert the space the player is on (1-40) to it's corresponding row in Matrix [B] (1-28). 0 if there is no corresponding row (they did not land on a property|
-|N|Number of players|Real|AMNNEW|Never|Set dimensions of [A], know when to loop back to first player|
-|O|Owner of Property Landed On|Real|AMNTURN|AMNTURN if a property is landed on|Store owner or property|
-|P|Current player|Real|AMNNEW|Every Turn at end of AMNTURN|Track current player|
-|R|Rolls|Real|AMNNEW|+1 every doubles roll, reset at beginning of AMNTURN|Track how many doubles are rolled|
+|L|Line|Real|MNINFO|MNINFO|Ensure not more than 7 lines displayed at once|
+|M|Row of [B] corresponding to player space S|Real|Beginning of MNTURN|Each time MNTURN Runs|Convert the space the player is on (1-40) to it's corresponding row in Matrix [B] (1-28). 0 if there is no corresponding row (they did not land on a property|
+|N|Number of players|Real|MNNEW|Never|Set dimensions of [A], know when to loop back to first player|
+|O|Owner of Property Landed On|Real|MNTURN|MNTURN if a property is landed on|Store owner or property|
+|P|Current player|Real|MNNEW|Every Turn at end of MNTURN|Track current player|
+|R|Rolls|Real|MNNEW|+1 every doubles roll, reset at beginning of MNTURN|Track how many doubles are rolled|
 |S|Space|Real|Beginning of AMNTURN|Each Roll|Shorten notation for current space|
-|T|Number of RRs|Real|AMNTURN, AMNINFO|+1 for every RR owned by the same person|Figure out how much rent to charge for a RR|
-|V|Player info to View|Real|Input in AMNVIEW|Input in AMNVIEW|Track how many doubles are rolled|
-|Z|If game can be continued|Boolean (Real, 0/1)|Input in AMNVIEW|Input in AMNVIEW|Track how many doubles are rolled|
+|T|Number of RRs|Real|MNTURN, AMNINFO|+1 for every RR owned by the same person|Figure out how much rent to charge for a RR|
+|V|Property info to View|Real|Input in MNVIEW, MNMANAG|Input in MNVIEW, MNMANAG|Track which property is selected|
+|W|Player info to View|Real|Input in MNVIEW, MNMANAG|Input in MNVIEW, MNMANAG|Track which player is selected|
+|Z|If game can be continued|Boolean (Real, 0/1)|Input in AMNVIEW|Input in MNVIEW|Track how many doubles are rolled|
 |Ans|Last evaluated expression|Varies|All the time|All the time|Indicator for Gotos under Ifs (not If:Thens) to avoid memory leaks|
 </details>
 
