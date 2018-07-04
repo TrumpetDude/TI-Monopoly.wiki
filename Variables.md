@@ -85,8 +85,9 @@ For holding values that stand alone and do not make sense to be grouped together
 |A|Amount gained or lost from a card|Real|MNTURN if a card is drawn |When a card is drawn|Store value of chance/community chest draw (temporarily, until actual cards are coded)|
 |C|Die #|Real|MNMOVE|Every Roll|Store Die Value|
 |D|Die #|Real|MNMOVE|Every Roll|Store Die Value|
-|I|Iterator|Real|Loops|Loops|Iterating |
+|I|Iterator|Real|Loops|Loops|Iterating|
 |J|Iterator|Real|Loops|Loops|Iterating, iterating another value while I is being used|
+|H|House cost|Real|MNMANAG|MNMANAG|Storng house cost|
 |L|Line|Real|MNINFO|MNINFO|Ensure not more than 7 lines displayed at once|
 |M|Row of [B] corresponding to player space S|Real|Beginning of MNTURN|Each time MNTURN Runs|Convert the space the player is on (1-40) to it's corresponding row in Matrix [B] (1-28). 0 if there is no corresponding row (they did not land on a property|
 |N|Number of players|Real|MNNEW|Never|Set dimensions of [A], know when to loop back to first player|
