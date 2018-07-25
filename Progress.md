@@ -1,9 +1,8 @@
 ### In the Works:
-* Rent for Standard Properties
-* Mortgaging
-* Buying/Selling Houses
+* Chance and Community Chest Cards
 
 ### Completed:
+* 25 July 2018 - Buying and selling houses (MANAG) _NOTE: Not yet fully tested._
 * 2 July 2018 - Information about Properties (INFO), Player Names instead of numbers, better property searching algorithm
 * 21 June 2018 - Rent for Utilities and Railroads, basic chance and community chest actions (TURN)
 * 18 June 2018 - Purchasing Properties (BUY)
