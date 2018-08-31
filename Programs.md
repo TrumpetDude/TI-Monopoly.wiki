@@ -2,21 +2,20 @@
 At some point, I would like to bundle all of these programs together into an app (memory permitting). Until the project is finished, they will remain separate programs. If memory becomes too big of an issue, I will use an assembly hexcode to archive some programs when they are not being used.
 
 ### Naming Convention
-1. A      - keeps the programs at the top of my list; they are easier to work on this way
-2. MN     - indicates that this is part of the Monopoly group of programs
-3. [NAME] - a short indicator of what the program does
+1. MN     - indicates that this is part of the Monopoly group of programs
+2. [NAME] - a short indicator of what the program does
 
 ### Programs List
-* AMNBUY   - used when purchasing a property
-* AMNINFO  - where information about players and properties can be viewed
-* AMNMENU  - the main menu of the program
-* AMNNEW   - creates a new game
-* AMNMOVE  - rolls the dice and moves the player
-* AMNPAY   - checks for overspending/bankruptcy
-* AMNTURN  - function varies depending on what space is landed on
-* AMNAUCT  - auctions properties
-* AMNMANAG - where players manage their properties (buy/sell houses, mortgage)
-* AMNTRADE - allows people to trade properties
+* MNBUY   - used when purchasing a property
+* MNINFO  - where information about players and properties can be viewed
+* MNMENU  - the main menu of the program
+* MNNEW   - creates a new game
+* MNMOVE  - rolls the dice and moves the player
+* MNPAY   - checks for overspending/bankruptcy
+* MNTURN  - function varies depending on what space is landed on
+* MNAUCT  - auctions properties
+* MNMANAG - where players manage their properties (buy/sell houses, mortgage)
+* MNTRADE - allows people to trade properties
 
 ### Program Functions:
 This is missing a couple of programs. I'll catch up with it at some point soon.
