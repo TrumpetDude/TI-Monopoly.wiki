@@ -7,7 +7,7 @@ At some point, I would like to bundle all of these programs together into an app
 3. [NAME] - a short indicator of what the program does
 
 ### Programs List
-* AMNBUY   - used when purchasing a program
+* AMNBUY   - used when purchasing a property
 * AMNINFO  - where information about players and properties can be viewed
 * AMNMENU  - the main menu of the program
 * AMNNEW   - creates a new game
