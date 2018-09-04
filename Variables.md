@@ -87,7 +87,7 @@ For holding values that stand alone and do not make sense to be grouped together
 |C|Die #|Real|MNMOVE|Every Roll|Store Die Value|
 |D|Die #|Real|MNMOVE|Every Roll|Store Die Value|
 |E|Even building indicator|Boolean (0/1)|MNMANAG|Evaluating if houses can be bought or sold|False if house purchase/sale is legal, true if it would result in 1 property of a set having 2 more or fewer houses than another|
-|I|Iterator|Real|Loops|Loops|Iterating|
+|I|Iterator/Temporary Variable|Real|Loops|Loops|Iterating|
 |J|Iterator|Real|Loops|Loops|Iterating, iterating another value while I is being used|
 |H|House cost|Real|MNMANAG|MNMANAG|Storng house cost|
 |L|Line|Real|MNINFO|MNINFO|Ensure not more than 7 lines displayed at once|
